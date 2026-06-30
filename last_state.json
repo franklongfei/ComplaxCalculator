@@ -1,0 +1,70 @@
+{
+  "v": 1,
+  "lang": "en",
+  "rect_to_polar": {
+    "re": "1.567",
+    "im": "0.499"
+  },
+  "polar_to_rect": {
+    "mag": "",
+    "ang": "",
+    "unit": "deg"
+  },
+  "ops": {
+    "op": "-",
+    "z1_use_polar": true,
+    "z1_re": "1",
+    "z1_im": "2",
+    "z1_mag": "0.31339",
+    "z1_ang": "66.5",
+    "z1_unit": "deg",
+    "z2_use_polar": true,
+    "z2_re": "3",
+    "z2_im": "4",
+    "z2_mag": "0.282",
+    "z2_ang": "65.3",
+    "z2_unit": "deg"
+  },
+  "ground": {
+    "kzcalc_z0": {
+      "use_polar": true,
+      "re": "63.323",
+      "im": "93.880",
+      "mag": "100",
+      "ang": "70",
+      "unit": "deg"
+    },
+    "kzcalc_z1": {
+      "use_polar": true,
+      "re": "31.126",
+      "im": "30.058",
+      "mag": "30",
+      "ang": "70",
+      "unit": "deg"
+    },
+    "imp_kz": {
+      "use_polar": true,
+      "re": "0.519",
+      "im": "0.181",
+      "mag": "0.550",
+      "ang": "19.240",
+      "unit": "deg"
+    },
+    "imp_u": {
+      "use_polar": true,
+      "re": "14430.000",
+      "im": "0.000",
+      "mag": "14430.000",
+      "ang": "0.000",
+      "unit": "deg"
+    },
+    "imp_i": {
+      "use_polar": true,
+      "re": "342.221",
+      "im": "-60.343",
+      "mag": "347.500",
+      "ang": "-10.000",
+      "unit": "deg"
+    }
+  }
+}
